@@ -279,41 +279,378 @@
       </div>
     </section>
 
-    <!-- 火箭整體配置 -->
-    <section class="section section-alt" id="overview">
+
+
+    <!-- FMEA 風險分析 -->
+    <section class="section section-alt" id="fmea">
       <div class="section-heading">
-        <p class="eyebrow">04 / ROCKET OVERVIEW</p>
-        <h2>火箭整體配置</h2>
-        <p>以下為目前已確認的整體配置摘要，未確認項目不列入正式規格。</p>
+        <p class="eyebrow">04 / FAILURE MODE & EFFECTS ANALYSIS</p>
+        <h2>FMEA 風險分析</h2>
+        <p>點選各項目即可展開失效分析內容。</p>
       </div>
 
-      <div class="overview-grid">
-        <div class="overview-card">
-          <span class="overview-number">01</span>
-          <h3>第一節｜鼻錐</h3>
-          <p>內部配置尚未確認。</p>
-        </div>
+      <div class="fmea-grid">
+        <details class="fmea-card">
+          <summary class="fmea-summary">
+            <span class="fmea-summary-main">
+              <span class="fmea-number">FMEA / 01</span>
+              <span class="fmea-summary-title">結構｜維持不同節固定</span>
+            </span>
+            <span class="fmea-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="fmea-card-content">
+            <div class="fmea-item">
+              <h3>所屬次系統</h3>
+              <p>結構</p>
+            </div>
+            <div class="fmea-item">
+              <h3>功能</h3>
+              <p>維持不同節固定</p>
+            </div>
+            <div class="fmea-item">
+              <h3>潛在失效模式</h3>
+              <p>結構散掉</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效影響</h3>
+              <p>飛行中影響CG</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效因素</h3>
+              <p>螺絲未拴緊</p>
+            </div>
+            <div class="fmea-item">
+              <h3>解決方式</h3>
+              <p>搭配卡榫固定</p>
+            </div>
+          </div>
+        </details>
 
-        <div class="overview-card">
-          <span class="overview-number">02</span>
-          <h3>第二節｜電子設備艙</h3>
-          <p>開傘用馬達、高度檢測、相機。</p>
-        </div>
+        <details class="fmea-card">
+          <summary class="fmea-summary">
+            <span class="fmea-summary-main">
+              <span class="fmea-number">FMEA / 02</span>
+              <span class="fmea-summary-title">結構｜計算CG</span>
+            </span>
+            <span class="fmea-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="fmea-card-content">
+            <div class="fmea-item">
+              <h3>所屬次系統</h3>
+              <p>結構</p>
+            </div>
+            <div class="fmea-item">
+              <h3>功能</h3>
+              <p>計算CG</p>
+            </div>
+            <div class="fmea-item">
+              <h3>潛在失效模式</h3>
+              <p>CG嚴重偏移</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效影響</h3>
+              <p>姿態不穩定</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效因素</h3>
+              <p>內部元件或配重固定不牢，飛行中發生位移</p>
+            </div>
+            <div class="fmea-item">
+              <h3>解決方式</h3>
+              <p>配重與加裝限位結構與防鬆脫固定件</p>
+            </div>
+          </div>
+        </details>
 
-        <div class="overview-card">
-          <span class="overview-number">03</span>
-          <h3>第三節｜機電系統</h3>
-          <p>9 軸感測器、LoRa 通訊。</p>
-        </div>
+        <details class="fmea-card">
+          <summary class="fmea-summary">
+            <span class="fmea-summary-main">
+              <span class="fmea-number">FMEA / 03</span>
+              <span class="fmea-summary-title">結構｜火箭結構製造</span>
+            </span>
+            <span class="fmea-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="fmea-card-content">
+            <div class="fmea-item">
+              <h3>所屬次系統</h3>
+              <p>結構</p>
+            </div>
+            <div class="fmea-item">
+              <h3>功能</h3>
+              <p>火箭結構製造</p>
+            </div>
+            <div class="fmea-item">
+              <h3>潛在失效模式</h3>
+              <p>未按照設計規格製作</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效影響</h3>
+              <p>飛行中氣流不穩定</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效因素</h3>
+              <p>人為誤差、機器誤差</p>
+            </div>
+            <div class="fmea-item">
+              <h3>解決方式</h3>
+              <p>備用零件以利重新製作</p>
+            </div>
+          </div>
+        </details>
 
-        <div class="overview-card">
-          <span class="overview-number">04</span>
-          <h3>尾翼</h3>
-          <p>三片梯形尾翼，位於火箭底部。</p>
-        </div>
+        <details class="fmea-card">
+          <summary class="fmea-summary">
+            <span class="fmea-summary-main">
+              <span class="fmea-number">FMEA / 04</span>
+              <span class="fmea-summary-title">航電｜供電至第二節</span>
+            </span>
+            <span class="fmea-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="fmea-card-content">
+            <div class="fmea-item">
+              <h3>所屬次系統</h3>
+              <p>航電</p>
+            </div>
+            <div class="fmea-item">
+              <h3>功能</h3>
+              <p>供電至第二節</p>
+            </div>
+            <div class="fmea-item">
+              <h3>潛在失效模式</h3>
+              <p>第二節無電力</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效影響</h3>
+              <p>開傘伺服馬達無法運作</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效因素</h3>
+              <p>連接二三節電線斷路(進水)</p>
+            </div>
+            <div class="fmea-item">
+              <h3>解決方式</h3>
+              <p>在電線洞口填滿矽利康</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="fmea-card">
+          <summary class="fmea-summary">
+            <span class="fmea-summary-main">
+              <span class="fmea-number">FMEA / 05</span>
+              <span class="fmea-summary-title">航電｜提供全系統電力</span>
+            </span>
+            <span class="fmea-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="fmea-card-content">
+            <div class="fmea-item">
+              <h3>所屬次系統</h3>
+              <p>航電</p>
+            </div>
+            <div class="fmea-item">
+              <h3>功能</h3>
+              <p>提供全系統電力</p>
+            </div>
+            <div class="fmea-item">
+              <h3>潛在失效模式</h3>
+              <p>未提供足夠電力</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效影響</h3>
+              <p>模組及開傘系統無法運作</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效因素</h3>
+              <p>電力不足、所供電壓過低</p>
+            </div>
+            <div class="fmea-item">
+              <h3>解決方式</h3>
+              <p>設置備用電池、計算所需電力</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="fmea-card">
+          <summary class="fmea-summary">
+            <span class="fmea-summary-main">
+              <span class="fmea-number">FMEA / 06</span>
+              <span class="fmea-summary-title">航電｜伺服馬達運動</span>
+            </span>
+            <span class="fmea-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="fmea-card-content">
+            <div class="fmea-item">
+              <h3>所屬次系統</h3>
+              <p>航電</p>
+            </div>
+            <div class="fmea-item">
+              <h3>功能</h3>
+              <p>伺服馬達運動</p>
+            </div>
+            <div class="fmea-item">
+              <h3>潛在失效模式</h3>
+              <p>應動而未動</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效影響</h3>
+              <p>艙門無法開啟、開傘系統無法運作</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效因素</h3>
+              <p>訊號線或電源接頭受震動鬆脫、接觸不良</p>
+            </div>
+            <div class="fmea-item">
+              <h3>解決方式</h3>
+              <p>接頭加裝防脫卡扣或熱縮套管，提前完成觸發測試</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="fmea-card">
+          <summary class="fmea-summary">
+            <span class="fmea-summary-main">
+              <span class="fmea-number">FMEA / 07</span>
+              <span class="fmea-summary-title">航電｜存取數據</span>
+            </span>
+            <span class="fmea-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="fmea-card-content">
+            <div class="fmea-item">
+              <h3>所屬次系統</h3>
+              <p>航電</p>
+            </div>
+            <div class="fmea-item">
+              <h3>功能</h3>
+              <p>存取數據</p>
+            </div>
+            <div class="fmea-item">
+              <h3>潛在失效模式</h3>
+              <p>記憶卡沒有資料</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效影響</h3>
+              <p>無法記錄飛行數據</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效因素</h3>
+              <p>接觸不良、進水</p>
+            </div>
+            <div class="fmea-item">
+              <h3>解決方式</h3>
+              <p>接孔在組裝前先擦拭，多次確認是否變形需更換。另外，在飛行過程利用無線傳輸得到的資料，可做為備用</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="fmea-card">
+          <summary class="fmea-summary">
+            <span class="fmea-summary-main">
+              <span class="fmea-number">FMEA / 08</span>
+              <span class="fmea-summary-title">回收｜降落傘開啟</span>
+            </span>
+            <span class="fmea-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="fmea-card-content">
+            <div class="fmea-item">
+              <h3>所屬次系統</h3>
+              <p>回收</p>
+            </div>
+            <div class="fmea-item">
+              <h3>功能</h3>
+              <p>降落傘開啟</p>
+            </div>
+            <div class="fmea-item">
+              <h3>潛在失效模式</h3>
+              <p>降落傘無法開啟</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效影響</h3>
+              <p>火箭自由落體</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效因素</h3>
+              <p>傘包黏住、推出過慢</p>
+            </div>
+            <div class="fmea-item">
+              <h3>解決方式</h3>
+              <p>優化折傘手法並使用防火布平滑包裹，換裝高彈力推傘彈簧</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="fmea-card">
+          <summary class="fmea-summary">
+            <span class="fmea-summary-main">
+              <span class="fmea-number">FMEA / 09</span>
+              <span class="fmea-summary-title">回收｜艙門開啟</span>
+            </span>
+            <span class="fmea-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="fmea-card-content">
+            <div class="fmea-item">
+              <h3>所屬次系統</h3>
+              <p>回收</p>
+            </div>
+            <div class="fmea-item">
+              <h3>功能</h3>
+              <p>艙門開啟</p>
+            </div>
+            <div class="fmea-item">
+              <h3>潛在失效模式</h3>
+              <p>艙門無法開啟</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效影響</h3>
+              <p>降落傘傘包無法推出</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效因素</h3>
+              <p>電流磁效應不足</p>
+            </div>
+            <div class="fmea-item">
+              <h3>解決方式</h3>
+              <p>事先測試，若不足則更換電磁鐵</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="fmea-card">
+          <summary class="fmea-summary">
+            <span class="fmea-summary-main">
+              <span class="fmea-number">FMEA / 10</span>
+              <span class="fmea-summary-title">酬載｜拍攝影像</span>
+            </span>
+            <span class="fmea-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="fmea-card-content">
+            <div class="fmea-item">
+              <h3>所屬次系統</h3>
+              <p>酬載</p>
+            </div>
+            <div class="fmea-item">
+              <h3>功能</h3>
+              <p>拍攝影像</p>
+            </div>
+            <div class="fmea-item">
+              <h3>潛在失效模式</h3>
+              <p>拍攝畫面嚴重模糊或扭曲</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效影響</h3>
+              <p>無法正常拍攝景物</p>
+            </div>
+            <div class="fmea-item">
+              <h3>失效因素</h3>
+              <p>火箭推進時產生高頻震動傳導至鏡頭模組</p>
+            </div>
+            <div class="fmea-item">
+              <h3>解決方式</h3>
+              <p>在攝影機與箭體支架間加裝泡棉或矽膠減震墊</p>
+            </div>
+          </div>
+        </details>
+
       </div>
-
-      <p class="final-note">本網站內容為設計概念展示，實際規格與配置仍以後續確認資料為準。</p>
     </section>
   </main>
 

@@ -769,3 +769,193 @@ footer p {
 .structure-description h3 {
   color: var(--blue-light);
 }
+
+
+/* FMEA 分析卡片 */
+.fmea-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 1260px;
+  margin: 0 auto;
+}
+
+.fmea-card {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: linear-gradient(155deg, var(--panel), #0a1b2d);
+  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.fmea-card:hover {
+  border-color: rgba(72, 170, 255, 0.55);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+.fmea-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--border);
+}
+
+.fmea-number {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.fmea-system {
+  padding: 4px 11px;
+  border: 1px solid rgba(72, 170, 255, 0.45);
+  border-radius: 20px;
+  color: var(--blue-light);
+  background: rgba(72, 170, 255, 0.09);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.fmea-card-content {
+  display: grid;
+  gap: 0;
+}
+
+.fmea-item {
+  padding: 13px 0;
+  border-bottom: 1px solid rgba(151, 190, 225, 0.11);
+}
+
+.fmea-item:first-child {
+  padding-top: 0;
+}
+
+.fmea-item:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.fmea-item h3 {
+  margin: 0 0 5px;
+  color: var(--blue-light);
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.fmea-item p {
+  margin: 0;
+  color: #e1edf9;
+  font-size: 0.96rem;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 800px) {
+  .fmea-grid {
+    grid-template-columns: 1fr;
+    max-width: 620px;
+  }
+}
+
+@media (max-width: 600px) {
+  .fmea-card {
+    padding: 20px 18px;
+  }
+}
+
+
+/* FMEA 可展開／收合卡片 */
+.fmea-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.fmea-card[open] {
+  border-color: rgba(72, 170, 255, 0.55);
+}
+
+.fmea-summary {
+  min-height: 88px;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.fmea-summary::-webkit-details-marker {
+  display: none;
+}
+
+.fmea-summary-main {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.fmea-summary-title {
+  color: var(--text);
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.fmea-toggle {
+  position: relative;
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  border: 1px solid rgba(72, 170, 255, 0.5);
+  border-radius: 50%;
+}
+
+.fmea-toggle::before,
+.fmea-toggle::after {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 12px;
+  width: 10px;
+  height: 2px;
+  background: var(--blue-light);
+  transition: transform 0.2s;
+}
+
+.fmea-toggle::after {
+  transform: rotate(90deg);
+}
+
+.fmea-card[open] .fmea-toggle::after {
+  transform: rotate(0);
+}
+
+.fmea-card-content {
+  padding: 0 24px 24px;
+  border-top: 1px solid var(--border);
+}
+
+.fmea-summary:focus-visible {
+  outline: 2px solid var(--blue-light);
+  outline-offset: -3px;
+}
+
+@media (max-width: 600px) {
+  .fmea-summary {
+    min-height: 78px;
+    padding: 17px 18px;
+  }
+
+  .fmea-card-content {
+    padding: 0 18px 20px;
+  }
+}
