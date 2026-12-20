@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071525">
+  <title>箭步如飛｜設計概念網站</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero" id="home">
+    <div class="hero-content">
+      <p class="eyebrow">ROCKET DESIGN PROJECT</p>
+      <h1>箭步如飛</h1>
+      <p class="hero-subtitle">歡迎來到箭步如飛的設計概念網站</p>
+      <a class="primary-link" href="#parachute">探索設計 <span>↓</span></a>
+    </div>
+    <div class="hero-decoration" aria-hidden="true">
+      <div class="hero-line"></div>
+      <div class="hero-dot"></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 降落傘系統 -->
+    <section class="section" id="parachute">
+      <div class="section-heading">
+        <p class="eyebrow">01 / PARACHUTE SYSTEM</p>
+        <h2>降落傘系統</h2>
+        <p>以下為三種概念方案的動畫示意，可操作按鈕觀看各方案的動作變化。</p>
+      </div>
+
+      <div class="concept-grid">
+
+        <!-- A 電磁鐵方案 -->
+        <article class="concept-card">
+          <div class="concept-title">
+            <span class="concept-letter">A</span>
+            <div>
+              <h3>電磁鐵方案</h3>
+              <p>以磁力概念呈現向上推出的動作</p>
+            </div>
+          </div>
+
+          <div class="animation-stage">
+            <svg viewBox="0 0 360 400" role="img" aria-label="電磁鐵方案概念動畫">
+              <defs>
+                <linearGradient id="coilGradient" x1="0" x2="1">
+                  <stop offset="0" stop-color="#1768a5"/>
+                  <stop offset="0.5" stop-color="#58baff"/>
+                  <stop offset="1" stop-color="#1768a5"/>
+                </linearGradient>
+              </defs>
+
+              <line x1="180" y1="65" x2="180" y2="355" class="guide-line"/>
+              <path d="M180 82 L170 98 L190 98 Z" class="direction-arrow"/>
+
+              <g id="a-package" class="package">
+                <rect x="140" y="105" width="80" height="42" rx="8" class="package-body"/>
+                <path d="M150 105 Q180 76 210 105" class="package-top"/>
+                <path d="M160 117 L200 117 M160 130 L200 130" class="package-detail"/>
+                <text x="180" y="96" text-anchor="middle" class="svg-label">傘包</text>
+              </g>
+
+              <text x="180" y="178" text-anchor="middle" class="pole-label">N</text>
+
+              <g id="a-coil">
+                <rect x="132" y="190" width="96" height="150" rx="12" class="coil-core"/>
+                <path d="
+                  M132 202 Q180 188 228 202
+                  M132 222 Q180 208 228 222
+                  M132 242 Q180 228 228 242
+                  M132 262 Q180 248 228 262
+                  M132 282 Q180 268 228 282
+                  M132 302 Q180 288 228 302
+                  M132 322 Q180 308 228 322
+                " class="coil-winding"/>
+              </g>
+
+              <text x="180" y="370" text-anchor="middle" class="svg-label">線圈示意</text>
+            </svg>
+          </div>
+
+          <p class="concept-description">傘包位於線圈上方，通電後線圈逐步亮起，傘包沿著垂直軸線向上移動。</p>
+          <button class="action-button" id="a-play" type="button">通電</button>
+        </article>
+
+        <!-- B 彈力網方案 -->
+        <article class="concept-card">
+          <div class="concept-title">
+            <span class="concept-letter">B</span>
+            <div>
+              <h3>彈力網方案</h3>
+              <p>以兩側繩索縮短呈現傘包移動</p>
+            </div>
+          </div>
+
+          <div class="animation-stage">
+            <svg viewBox="0 0 360 400" role="img" aria-label="彈力網方案概念動畫">
+              <rect x="72" y="72" width="216" height="280" rx="8" class="chamber-outline"/>
+
+              <!-- 上方艙門兩側固定位置 -->
+              <circle cx="112" cy="95" r="5" class="anchor-point"/>
+              <circle cx="248" cy="95" r="5" class="anchor-point"/>
+
+              <!-- 兩條繩子由上方固定點連接至下方傘包 -->
+              <line id="b-left-rope" x1="112" y1="95" x2="150" y2="250" class="rope"/>
+              <line id="b-right-rope" x1="248" y1="95" x2="210" y2="250" class="rope"/>
+
+              <g id="b-package" class="package">
+                <rect x="145" y="225" width="70" height="48" rx="8" class="package-body"/>
+                <path d="M153 237 L207 237 M153 249 L207 249 M153 261 L207 261" class="package-detail"/>
+                <text x="180" y="214" text-anchor="middle" class="svg-label">傘包</text>
+              </g>
+
+              <text x="180" y="380" text-anchor="middle" class="svg-label">艙體示意</text>
+            </svg>
+          </div>
+
+          <p class="concept-description">兩條繩子固定於上方艙門左右兩側，向下連接傘包。繩子縮短時，傘包跟著向上移動並離開艙體。</p>
+          <button class="action-button" id="b-play" type="button">縮短繩子</button>
+        </article>
+
+        <!-- C 彈簧與艙門方案 -->
+        <article class="concept-card">
+          <div class="concept-title">
+            <span class="concept-letter">C</span>
+            <div>
+              <h3>彈簧與艙門方案</h3>
+              <p>以艙門消失及彈簧伸長呈現動作</p>
+            </div>
+          </div>
+
+          <div class="animation-stage">
+            <svg viewBox="0 0 360 400" role="img" aria-label="彈簧與艙門方案概念動畫">
+              <rect x="72" y="65" width="216" height="287" rx="8" class="chamber-outline"/>
+              <line x1="180" y1="48" x2="180" y2="355" class="guide-line"/>
+              <path d="M180 50 L170 65 L190 65 Z" class="direction-arrow"/>
+
+              <!-- 艙門 -->
+              <line id="c-hatch" x1="105" y1="112" x2="255" y2="112" class="hatch-line"/>
+
+              <!-- 彈簧在傘包後方 -->
+              <path id="c-spring"
+                    d="M180 315 L165 307 L195 299 L165 291 L195 283 L165 275 L195 267 L180 259"
+                    class="spring-line"/>
+
+              <line x1="145" y1="315" x2="215" y2="315" class="spring-base"/>
+
+              <g id="c-package" class="package">
+                <rect x="145" y="119" width="70" height="42" rx="8" class="package-body"/>
+                <path d="M153 132 L207 132 M153 145 L207 145" class="package-detail"/>
+                <text x="180" y="105" text-anchor="middle" class="svg-label">傘包</text>
+              </g>
+
+              <text x="180" y="375" text-anchor="middle" class="svg-label">底部固定示意</text>
+            </svg>
+          </div>
+
+          <p class="concept-description">艙門以橫線消失表示開啟；彈簧從底部向上伸長，傘包同步向上移動。</p>
+          <button class="action-button" id="c-play" type="button">艙門開啟</button>
+        </article>
+
+      </div>
+
+      <!-- 投票區 -->
+      <div class="vote-panel">
+        <p class="eyebrow">YOUR OPINION</p>
+        <h3>你比較支持哪一種方案？</h3>
+        <p class="vote-hint">可以複選，送出後會在本頁顯示你的選擇。</p>
+
+        <form id="vote-form">
+          <div class="vote-options">
+            <label class="vote-option">
+              <input type="checkbox" name="vote" value="A｜電磁鐵方案">
+              <span><strong>A</strong> 電磁鐵方案</span>
+            </label>
+
+            <label class="vote-option">
+              <input type="checkbox" name="vote" value="B｜彈力網方案">
+              <span><strong>B</strong> 彈力網方案</span>
+            </label>
+
+            <label class="vote-option">
+              <input type="checkbox" name="vote" value="C｜彈簧與艙門方案">
+              <span><strong>C</strong> 彈簧與艙門方案</span>
+            </label>
+          </div>
+
+          <button class="action-button vote-submit" type="submit">送出選擇</button>
+        </form>
+
+        <div id="vote-result" class="vote-result" aria-live="polite" hidden></div>
+      </div>
+    </section>
+
+    <!-- 火箭分節 -->
+    <section class="section section-alt" id="structure">
+      <div class="section-heading">
+        <p class="eyebrow">02 / ROCKET STRUCTURE</p>
+        <h2>火箭分節</h2>
+        <p>點選火箭不同區段，查看目前已確認的配置資訊。</p>
+      </div>
+
+      <div class="structure-layout">
+        <div class="rocket-stage">
+          <svg viewBox="0 0 260 590" role="group" aria-label="可點選各區段的火箭側視概念示意圖">
+            <path d="M130 25 L155 105 L155 490 L105 490 L105 105 Z" class="rocket-body"/>
+
+            <path d="M130 25 L155 105 L105 105 Z"
+                  class="rocket-nose rocket-part is-selected"
+                  data-part="nose" role="button" tabindex="0"
+                  aria-label="查看第一節鼻錐資訊" aria-pressed="true"/>
+
+            <rect x="105" y="106" width="50" height="149"
+                  class="rocket-part rocket-part-hit"
+                  data-part="electronics" role="button" tabindex="0"
+                  aria-label="查看第二節電子設備艙資訊" aria-pressed="false"/>
+
+            <rect x="105" y="256" width="50" height="133"
+                  class="rocket-part rocket-part-hit"
+                  data-part="mechanical" role="button" tabindex="0"
+                  aria-label="查看第三節機電系統資訊" aria-pressed="false"/>
+
+            <line x1="105" y1="105" x2="155" y2="105" class="rocket-divider"/>
+            <line x1="105" y1="255" x2="155" y2="255" class="rocket-divider"/>
+            <line x1="105" y1="390" x2="155" y2="390" class="rocket-divider"/>
+
+            <!-- 尾翼側視投影：以貼近箭身的細長薄片呈現，不直接展示平面梯形輪廓 -->
+            <path d="M105 430 L88 463 L94 490 L105 490 Z"
+                  class="rocket-fin rocket-part"
+                  data-part="fins" role="button" tabindex="0"
+                  aria-label="查看尾翼資訊" aria-pressed="false"/>
+            <path d="M155 430 L172 463 L166 490 L155 490 Z"
+                  class="rocket-fin rocket-part"
+                  data-part="fins" role="button" tabindex="0"
+                  aria-label="查看尾翼資訊" aria-pressed="false"/>
+            <path d="M105 490 L155 490 L155 510 L105 510 Z" class="rocket-tail"/>
+
+            <text x="175" y="80" class="rocket-label">鼻錐</text>
+            <text x="175" y="185" class="rocket-label">第二節</text>
+            <text x="175" y="330" class="rocket-label">第三節</text>
+            <text x="175" y="455" class="rocket-label">尾翼</text>
+          </svg>
+        </div>
+
+        <div class="structure-info">
+          <div class="structure-description" id="structure-description" aria-live="polite">
+            <h3>第一節｜鼻錐</h3>
+            <p>內部配置有一個配重塊。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 防水與線路 -->
+    <section class="section" id="waterproof">
+      <div class="section-heading">
+        <p class="eyebrow">03 / WATERPROOF & WIRING</p>
+        <h2>防水與線路</h2>
+        <p>目前已確認的線路配置與連接方式。</p>
+      </div>
+
+      <div class="info-panel">
+        <h3>第二節與第三節交界</h3>
+        <p>第二節電子設備艙與第三節機電系統直接連接，交界處預計使用橡膠，讓約三條電線通過。</p>
+
+        <div class="wire-illustration" aria-label="三條線路概念示意">
+          <div class="wire-box">第二節</div>
+          <div class="rubber-block">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="wire-box">第三節</div>
+        </div>
+
+        <p class="muted">其他防水位置與密封方式尚未確認。</p>
+      </div>
+    </section>
+
+    <!-- 火箭整體配置 -->
+    <section class="section section-alt" id="overview">
+      <div class="section-heading">
+        <p class="eyebrow">04 / ROCKET OVERVIEW</p>
+        <h2>火箭整體配置</h2>
+        <p>以下為目前已確認的整體配置摘要，未確認項目不列入正式規格。</p>
+      </div>
+
+      <div class="overview-grid">
+        <div class="overview-card">
+          <span class="overview-number">01</span>
+          <h3>第一節｜鼻錐</h3>
+          <p>內部配置尚未確認。</p>
+        </div>
+
+        <div class="overview-card">
+          <span class="overview-number">02</span>
+          <h3>第二節｜電子設備艙</h3>
+          <p>開傘用馬達、高度檢測、相機。</p>
+        </div>
+
+        <div class="overview-card">
+          <span class="overview-number">03</span>
+          <h3>第三節｜機電系統</h3>
+          <p>9 軸感測器、LoRa 通訊。</p>
+        </div>
+
+        <div class="overview-card">
+          <span class="overview-number">04</span>
+          <h3>尾翼</h3>
+          <p>三片梯形尾翼，位於火箭底部。</p>
+        </div>
+      </div>
+
+      <p class="final-note">本網站內容為設計概念展示，實際規格與配置仍以後續確認資料為準。</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>箭步如飛｜ROCKET DESIGN PROJECT</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
